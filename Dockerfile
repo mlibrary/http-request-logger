@@ -1,4 +1,4 @@
-FROM ruby:4.0.10-trixie@sha256:84e854507d7f2ffc9061e32d47c16d7413bcb1fa55ec29c1927f9e4d62fa6cf3
+FROM ruby:4.0.10-trixie@sha256:d5115d88dd8b35eaea515d02f12c29aba5d2c4db287016914201b2f008a76476
 
 RUN useradd -d /tmp appuser \
   && gem install sinatra rackup puma
